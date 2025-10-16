@@ -1,0 +1,343 @@
+@media (max-width: 480px) {
+  .navbar {
+    padding: 0 10px;
+    height: auto;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .logo {
+    font-size: 22px;
+    margin: 8px 0;
+  }
+
+  .nav-links {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px 10px;
+    width: 100%;
+  }
+
+  .nav-links li a {
+    font-size: 8px;
+    padding: 2px 2px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+
+  /* ===== NAVBAR ===== */
+  .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0 25px;
+    height: 65px;
+    background-color: black;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    border-bottom: 1px solid white; /* ✅ keep the white line */
+  }
+
+  .logo {
+    font-size: 28px;
+    color: white;
+    font-weight: bold;
+    margin-right: 25px;
+    white-space: nowrap;
+  }
+
+  .nav-links {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    grid-template-rows: repeat(2, auto);
+    gap: 6px 15px;
+    width: 100%;
+  }
+
+  .nav-links li {
+    list-style: none;
+  }
+
+  .nav-links li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 6px 12px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+
+  /* ===== HERO SECTION ===== */
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 120px 20px 60px;
+  }
+
+  .hero-text {
+    margin: 0 auto;
+    max-width: 90%;
+  }
+
+  .hero-text h1 {
+    font-size: 40px;
+  }
+
+  .hero-text .highlight {
+    font-size: 32px;
+  }
+
+  .hero-text p {
+    font-size: 18px;
+    margin-bottom: 30px;
+  }
+
+  .buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .Me {
+    margin: 40px auto 0;
+  }
+
+  .Me img {
+    width: 250px;
+    border-radius: 40px;
+  }
+
+  .socials {
+    justify-content: center;
+    margin-top: 50px;
+  }
+
+  .socials a {
+    width: 40px;
+    height: 40px;
+  }
+
+  /* ===== ABOUT SECTION ===== */
+  .about {
+    padding: 80px 20px;
+    margin: 0;
+  }
+
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+    margin: 0;
+  }
+
+  .about-image img {
+    width: 280px;
+  }
+
+  .about-text h2 {
+    font-size: 40px;
+  }
+
+  .about-text p {
+    font-size: 18px;
+  }
+
+  /* ===== HOBBIES ===== */
+  .hobbies {
+    padding: 60px 20px;
+  }
+
+  .hobbies h2 {
+    font-size: 40px;
+  }
+
+  .hobbies-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .hobby-item img {
+    width: 90px;
+    height: 90px;
+  }
+
+  .hobby-item span {
+    font-size: 20px;
+    padding: 6px 15px;
+  }
+
+  /* ===== SKILLS ===== */
+  .skills {
+    padding: 60px 20px;
+  }
+
+  .skills h2 {
+    font-size: 40px;
+  }
+
+  .skills-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .skill-card {
+    max-width: 90%;
+    padding: 25px;
+  }
+
+  .skill-card h3 {
+    font-size: 28px;
+  }
+
+  .skill-card p {
+    font-size: 18px;
+  }
+
+  /* ===== GALLERY ===== */
+  .gallery h2 {
+    font-size: 40px;
+  }
+
+  .gallery-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    justify-items: center;
+    align-items: center;
+  }
+
+  .gallery-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .gallery-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+  }
+
+  /* ===== SERVICES ===== */
+  .services {
+    padding: 60px 20px;
+  }
+
+  .services h2 {
+    font-size: 40px;
+  }
+
+  .services-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .service-card {
+    max-width: 90%;
+    padding: 25px;
+  }
+
+  .service-card h3 {
+    font-size: 22px;
+  }
+
+  .service-card p {
+    font-size: 18px;
+  }
+
+  /* ===== REVIEWS ===== */
+  .reviews {
+    padding: 60px 20px;
+  }
+
+  .reviews h2 {
+    font-size: 40px;
+  }
+
+  .reviews-intro {
+    font-size: 18px;
+  }
+
+  .reviews-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .review-card {
+    max-width: 90%;
+    scale: 100%;
+  }
+
+  /* ===== FOOTER ===== */
+  .footer {
+  position: relative;
+  z-index: 1;
+  padding: 50px 40px;
+}
+
+  .footer::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: -1;
+  }
+
+  .footer-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    text-align: left;
+    align-items: start;
+  }
+
+  .footer-about h2 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 15px;
+  }
+
+  .footer-about p {
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 400px;
+  }
+}
+
+/* ===== DESKTOP VIEW ===== */
+@media (min-width: 1024px) {
+  .navbar{
+    border-bottom: 1px solid white; /* ✅ keep the white line */
+  }
+
+  .footer {
+    background: #000;
+    color: #fff;
+    padding: 60px 80px;
+    border-top: 2px solid #fff;
+  }
+
+  .footer-container {
+    grid-template-columns: 1.7fr 1fr 1fr 1fr;
+    gap: 130px;
+    align-items: start;
+  }
+
+  .footer-about h2 {
+    font-size: 34px;
+  }
+
+  .footer-about p {
+    font-size: 17px;
+  }
+}
